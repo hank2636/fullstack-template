@@ -1,0 +1,3 @@
+CREATE USER person WITH PASSWORD 'P@ssw0rd' CREATEDB;
+
+CREATE DATABASE personal OWNER person;
